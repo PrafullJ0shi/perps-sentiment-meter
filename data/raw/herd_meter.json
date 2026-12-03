@@ -1,0 +1,43 @@
+{
+ "source": "herd-of-top-traders data/meter.json (copied as a snapshot, public Hyperliquid data only)",
+ "built_at_ist": "04 Dec, 00:21 IST",
+ "built_at_unix": 1796323873.123,
+ "thresholds": {
+  "buy": 30.0,
+  "sell": -30.0
+ },
+ "label_note": "paper / untested, not advice",
+ "coins": {
+  "SOL": {
+   "score": -31.2,
+   "label": "SELL",
+   "mark": 67.484,
+   "inputs_used": 14,
+   "inputs_total": 16,
+   "reasons_for": [
+    "Fresh entries, last 60 min: 2 fresh entries (0 long, 2 short), $23k in total (points short, -5)",
+    "Herd entry vs mark: persistent traders lean short from 86.41, +21.9% in profit (points short, -5)",
+    "Named public wallets: 2 named people hold SOL: $0 long vs $8.07M short (points short, -5)"
+   ],
+   "reasons_against": [
+    "Live herd, size: $90k net long ($131k long vs $42k short) (points long, +3)"
+   ]
+  },
+  "HYPE": {
+   "score": -22.0,
+   "label": "NEUTRAL",
+   "mark": 64.9642,
+   "inputs_used": 13,
+   "inputs_total": 16,
+   "reasons_for": [
+    "Entries of $100k+, last 60 min: short $200k by a verified wallet at 03 Dec, 23:33 IST (points short, -6)",
+    "Named public wallets: 2 named people hold HYPE: $14 long vs $6.45M short (points short, -6)",
+    "Live herd, size: $8.36M net short ($338k long vs $8.70M short) (points short, -5)"
+   ],
+   "reasons_against": [
+    "Funding (contrarian): hourly +0.00081%, higher than 18% of the last week (longs pay) (points long, +4)",
+    "Open interest flow: OI -2.8% and price -2.0% over 24h (points long, +3)"
+   ]
+  }
+ }
+}
