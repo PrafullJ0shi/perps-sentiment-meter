@@ -1,0 +1,1347 @@
+{
+ "as_of_utc": "2026-12-03T19:00:00Z",
+ "status": "untested: see PREREGISTRATION.md and docs/first-check.md",
+ "weights": {
+  "posts": 0.2,
+  "words": 0.15,
+  "news": 0.1,
+  "funding": 0.1,
+  "price": 0.15,
+  "herd": 0.3
+ },
+ "label_thresholds": {
+  "bullish": 30.0,
+  "bearish": -30.0
+ },
+ "coins": {
+  "SOL": {
+   "meter": -18.6,
+   "label": "mixed",
+   "extreme": false,
+   "sub_scores": {
+    "posts": -0.9,
+    "words": 14.6,
+    "news": -40.1,
+    "funding": 53.6,
+    "price": -84.3,
+    "herd": -31.2
+   },
+   "effective_weights": {
+    "posts": 0.2,
+    "words": 0.15,
+    "news": 0.1,
+    "funding": 0.1,
+    "price": 0.15,
+    "herd": 0.3
+   },
+   "detail": {
+    "posts": {
+     "n_posts": 24,
+     "n_spam": 5,
+     "n_scored": 11,
+     "n_neutral": 13,
+     "n_authors": 23,
+     "rows": [
+      {
+       "id": "2128476885537419510",
+       "user": "DCrew_onsol",
+       "url": "https://x.com/DCrew_onsol/status/2128476885537419510",
+       "followers": 147,
+       "likes": 1,
+       "reposts": 0,
+       "replies": 1,
+       "text": "The Long Night is coming. 500 people died on the same night. DEAD CREW 500 survivors of the dead On @solana. Supply: 500 OG: 0.055 SOL WL: 0.1 SOL Public: 0.15 SOL Mint: Dec 26 #Solana #NFT #DeadCrew",
+       "score": 19.7,
+       "hits": [
+        {
+         "word": "long",
+         "weight": 0.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 3.244,
+       "notes": []
+      },
+      {
+       "id": "2128487214988603770",
+       "user": "VoidForgeCLIPS",
+       "url": "https://x.com/VoidForgeCLIPS/status/2128487214988603770",
+       "followers": 137,
+       "likes": 1,
+       "reposts": 0,
+       "replies": 0,
+       "text": "$BITMAN Another solid Solana trade closed! BUY: 10.00 SOL SELL: 14.88 SOL PROFIT: +4.53 SOL ROI: +45.34% Taking profits and staying disciplined. CA: Geug2jvGtZqEZ5davqgvyQYFdjjamCfTN3gmU325pump #Solana #Memecoins #SOL #Trading",
+       "score": 83.4,
+       "hits": [
+        {
+         "word": "buy",
+         "weight": 1,
+         "negated": false
+        },
+        {
+         "word": "sell",
+         "weight": -1,
+         "negated": false
+        },
+        {
+         "word": "profit",
+         "weight": 1,
+         "negated": false
+        },
+        {
+         "word": "profits",
+         "weight": 1,
+         "negated": false
+        },
+        {
+         "word": "pump",
+         "weight": 1,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 0.0,
+       "notes": [
+        "contract address or CA line"
+       ]
+      },
+      {
+       "id": "2128491314505212364",
+       "user": "FreekPatron",
+       "url": "https://x.com/FreekPatron/status/2128491314505212364",
+       "followers": 868,
+       "likes": 16,
+       "reposts": 3,
+       "replies": 8,
+       "text": "Yoooooo!! @kwinkys got them!! 25 $SOL Freek Mode XL @LuckyHashWin scratchcards with 25 chances to hit 12 $SOL Jackpot Congrats!! $SOL $LHT @solana #Solana #gaming",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 7.333,
+       "notes": []
+      },
+      {
+       "id": "2128490166973026417",
+       "user": "LeftVoicChannel",
+       "url": "https://x.com/LeftVoicChannel/status/2128490166973026417",
+       "followers": 72,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "How it works on Solana: 1. Open TokenPocket, go to your Solana wallet 2. Tap the token (e.g. USDT) then Send 3. Choose how the fee is paid: SOL, USDT or USDC 4. The fee switches to Gas-Free. No topping up SOL first.",
+       "score": -15.9,
+       "hits": [
+        {
+         "word": "up",
+         "weight": -0.4,
+         "negated": true
+        }
+       ],
+       "rules": [],
+       "weight": 1.914,
+       "notes": []
+      },
+      {
+       "id": "2128515728571564454",
+       "user": "smartcoded",
+       "url": "https://x.com/smartcoded/status/2128515728571564454",
+       "followers": 5355,
+       "likes": 36,
+       "reposts": 1,
+       "replies": 31,
+       "text": "I went into my first date with @CoWSwap on Solana expecting the usual red flags. I build Corvo_xyz, which routes swaps on Solana, so I know the dealbreakers: keeping SOL aside just for gas, and paying for a swap that fails anyway.",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 10.611,
+       "notes": []
+      },
+      {
+       "id": "2128475275621183692",
+       "user": "MarketCapOf",
+       "url": "https://x.com/MarketCapOf/status/2128475275621183692",
+       "followers": 13178,
+       "likes": 0,
+       "reposts": 1,
+       "replies": 0,
+       "text": "Solana is racing to secure its network against a threat that could reshape blockchain security, with developers targeting March 2027 for a quantum-resistant upgrade. But while its long-term security roadmap advances, SOL's near-term price outlook remains far less certain.",
+       "score": -19.7,
+       "hits": [
+        {
+         "word": "threat",
+         "weight": -1.5,
+         "negated": false
+        },
+        {
+         "word": "upgrade",
+         "weight": 1,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 6.086,
+       "notes": []
+      },
+      {
+       "id": "2128487905408831493",
+       "user": "coinainewsjaz",
+       "url": "https://x.com/coinainewsjaz/status/2128487905408831493",
+       "followers": 3,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "SOLANA IS PREPARING FOR A THREAT THAT COULD DESTROY CRYPTO. It's NOT a market crash. It's NOT a competitor. It's QUANTUM COMPUTING. Solana is building Quantumglow & Falcon signatures to protect wallets. Is your crypto ready",
+       "score": 19.7,
+       "hits": [
+        {
+         "word": "threat",
+         "weight": -1.5,
+         "negated": false
+        },
+        {
+         "word": "crash",
+         "weight": 2.0,
+         "negated": true
+        }
+       ],
+       "rules": [],
+       "weight": 0.0,
+       "notes": [
+        "author has under 20 followers"
+       ]
+      },
+      {
+       "id": "2128512303226089844",
+       "user": "Sagaanimator",
+       "url": "https://x.com/Sagaanimator/status/2128512303226089844",
+       "followers": 413,
+       "likes": 2,
+       "reposts": 0,
+       "replies": 1,
+       "text": "Having USDC but no SOL can leave you stuck when you need to make a transaction on Solana. This animation explains how Ghost Gas works: eligible transfers with zero SOL, and let Ghost cover the network fee through its relayer.",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 4.208,
+       "notes": []
+      },
+      {
+       "id": "2128505746790949148",
+       "user": "VorexaChain",
+       "url": "https://x.com/VorexaChain/status/2128505746790949148",
+       "followers": 1,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Introducing Vorexa. $VOREXA : CXk3bkC4X5fCBVbSY8uj6ZnpUQbWPkEHJPBmAYJqpump Solana's own fast lane, settled on Solana. SVM Layer 2, same programs, wallets and tools, SOL fees, checkpoints to Solana every 60s.",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 0.0,
+       "notes": [
+        "contract address or CA line",
+        "author has under 20 followers"
+       ]
+      },
+      {
+       "id": "2128517821651190143",
+       "user": "axelmadden1",
+       "url": "https://x.com/axelmadden1/status/2128517821651190143",
+       "followers": 145,
+       "likes": 1,
+       "reposts": 0,
+       "replies": 0,
+       "text": "SOLANA FACT: Failed transactions can still incur fees when processed on-chain. Paying for execution doesn't guarantee success. Understanding how blockchain transactions work is essential before interacting with DeFi. #Solana $SOL",
+       "score": -38.0,
+       "hits": [
+        {
+         "word": "failed",
+         "weight": -1,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 1.425,
+       "notes": [
+        "2 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128520193186074779",
+       "user": "MrbullrunLA",
+       "url": "https://x.com/MrbullrunLA/status/2128520193186074779",
+       "followers": 37,
+       "likes": 1,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Bitcoin fights to hold $55K amid $250M liquidations. Jito 9% APY, Jupiter & Raydium sustain $SOL. #Bitcoin #Solana $BTC $SOL",
+       "score": -53.7,
+       "hits": [
+        {
+         "word": "liquidations",
+         "weight": -1.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 2.175,
+       "notes": []
+      },
+      {
+       "id": "2128505357131485275",
+       "user": "BlackRocktradez",
+       "url": "https://x.com/BlackRocktradez/status/2128505357131485275",
+       "followers": 1452,
+       "likes": 1,
+       "reposts": 0,
+       "replies": 1,
+       "text": "$qOMPUTE CALLED AT JUST $18K MC. Another early entry on the Solana trenches. Caught this Solana gem around $18K MC. CA: FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump #Solana #SOL #Memecoin1000x",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 0.0,
+       "notes": [
+        "contract address or CA line"
+       ]
+      },
+      {
+       "id": "2128558125447811569",
+       "user": "MoleCrypto_",
+       "url": "https://x.com/MoleCrypto_/status/2128558125447811569",
+       "followers": 676,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "While others debate narratives, $Solana just keeps building and scaling. Sub-second transactions. Thriving DeFi + memes + consumer apps. Developer activity through the roof. Speed + usability = adoption. Bullish on $SOL @solana #Solana #SOL #Crypto #Trading",
+       "score": 92.2,
+       "hits": [
+        {
+         "word": "adoption",
+         "weight": 1,
+         "negated": false
+        },
+        {
+         "word": "bullish",
+         "weight": 3,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 2.836,
+       "notes": []
+      },
+      {
+       "id": "2128526127694229987",
+       "user": "axelmadden1",
+       "url": "https://x.com/axelmadden1/status/2128526127694229987",
+       "followers": 145,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "SOLANA FACT: Staking delegates voting weight to validators that help secure the network. Rewards vary, validator performance matters, and SOL's market price can fluctuate significantly. Staking isn't risk-free income. #Solana $SOL",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 1.095,
+       "notes": [
+        "2 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128525920835162541",
+       "user": "gandreou007",
+       "url": "https://x.com/gandreou007/status/2128525920835162541",
+       "followers": 30275,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "$SOL: APOLLO CREDIT IS COMING ONCHAIN ON SOLANA. Superstate launched APRIME on Solana, the first fund dedicated to Apollo's $35B AMAPS structured credit program. Also: 1.28M wallets now hold tokenized RWAs on Solana, up 17x from 73K a year ago.",
+       "score": 19.7,
+       "hits": [
+        {
+         "word": "up",
+         "weight": 0.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 4.481,
+       "notes": []
+      },
+      {
+       "id": "2128504582850707946",
+       "user": "liveshare91",
+       "url": "https://x.com/liveshare91/status/2128504582850707946",
+       "followers": 15,
+       "likes": 1,
+       "reposts": 0,
+       "replies": 0,
+       "text": "SOLANA. Get a $3 (FREE). More potential SOL rewards. Just join the whitelist and secure your spot! No complicated tasks. JOIN WHITELIST #Airdrop #Solana #SOL #Crypto #FreeCrypto #Web3 #BTC #Bitcoin #FreeSolana",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 0.0,
+       "notes": [
+        "airdrop, whitelist or signals pitch",
+        "author has under 20 followers"
+       ]
+      },
+      {
+       "id": "2128552890079780921",
+       "user": "ONC187",
+       "url": "https://x.com/ONC187/status/2128552890079780921",
+       "followers": 1742,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Whale Alert. A single wallet just moved 277,263.42 SOL (~ $19.05M) in one transfer. Spotted on-chain at 10:23 AM ET. Thesis over hype, always. Not financial advice. #SOL #whalealert #onchain #solana",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 3.244,
+       "notes": []
+      },
+      {
+       "id": "2128544420966379982",
+       "user": "_erderm",
+       "url": "https://x.com/_erderm/status/2128544420966379982",
+       "followers": 2496,
+       "likes": 93,
+       "reposts": 24,
+       "replies": 21,
+       "text": "One thing I find interesting about GhostLabs is its approach to gas fees on Solana. Imagine having tokens in a wallet but no SOL to pay for the transaction fee. Ghost Gas is designed to address that problem.",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 10.918,
+       "notes": []
+      },
+      {
+       "id": "2128494943752884545",
+       "user": "mdtrade",
+       "url": "https://x.com/mdtrade/status/2128494943752884545",
+       "followers": 22126,
+       "likes": 21,
+       "reposts": 0,
+       "replies": 3,
+       "text": "Could #SOL be the next BTC? My view is that SOL has a credible route to becoming a leading asset for on chain finance. #Bitcoin's investment case centres on scarcity and its 21 million supply cap. Solana has ongoing issuance to reward staking.",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 10.419,
+       "notes": []
+      },
+      {
+       "id": "2128541976232374480",
+       "user": "SydneyThecmo",
+       "url": "https://x.com/SydneyThecmo/status/2128541976232374480",
+       "followers": 33131,
+       "likes": 2,
+       "reposts": 0,
+       "replies": 1,
+       "text": "Went all-in on a Solana meme coin last cycle. Made 20x in three days. Gave it all back in two. $SOL sitting at 68 now. The platform held. My ego did not. #Solana",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 7.242,
+       "notes": []
+      },
+      {
+       "id": "2128475214010868124",
+       "user": "CODFATHER_sol",
+       "url": "https://x.com/CODFATHER_sol/status/2128475214010868124",
+       "followers": 40,
+       "likes": 22,
+       "reposts": 0,
+       "replies": 21,
+       "text": "Every ocean needs a boss. The Codfather is coming to Solana. The family is gathering. Business begins soon. $COD #Solana #SOL #PumpFun #Memecoins #Crypto #Degen",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 1.347,
+       "notes": [
+        "5 or more hashtags: weight x0.3"
+       ]
+      },
+      {
+       "id": "2128506524700151839",
+       "user": "99krypto",
+       "url": "https://x.com/99krypto/status/2128506524700151839",
+       "followers": 3076,
+       "likes": 3,
+       "reposts": 1,
+       "replies": 0,
+       "text": "Updates on Solana (SOL), Hedera (HBAR), and Nervos Network (CKB). Got it, I'll keep you updated on Solana (SOL), Hedera (HBAR), and Nervos Network (CKB).",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 6.205,
+       "notes": []
+      },
+      {
+       "id": "2128476127639248921",
+       "user": "ProjectionsLab",
+       "url": "https://x.com/ProjectionsLab/status/2128476127639248921",
+       "followers": 558,
+       "likes": 1,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Price move, Solana. Solana is down 11.4% in 24 hours, at $63.89. On Kalshi, Solana at $63.50 or above at the 9:00 AM ET close costs 52.7 cents, fee included. $SOL #Solana",
+       "score": -38.0,
+       "hits": [
+        {
+         "word": "down",
+         "weight": -1,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 3.583,
+       "notes": []
+      },
+      {
+       "id": "2128494873884131732",
+       "user": "FirstNestSol",
+       "url": "https://x.com/FirstNestSol/status/2128494873884131732",
+       "followers": 253,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Solana from Zero, Ep.39. Wrapped SOL does not use the token burn path. Solana's Token Program documentation states that the native mint does not support burning.",
+       "score": -15.9,
+       "hits": [
+        {
+         "word": "support",
+         "weight": -0.4,
+         "negated": true
+        }
+       ],
+       "rules": [],
+       "weight": 2.42,
+       "notes": []
+      }
+     ]
+    },
+    "words": {
+     "recent_bull_share": 0.5853,
+     "week_mean": 0.5636,
+     "week_sd": 0.0736,
+     "z": 0.3,
+     "n_posts_recent": 2559,
+     "n_posts_week": 39531
+    },
+    "news": {
+     "n": 5,
+     "rows": [
+      {
+       "title": "Solana rebounds from $62 as $75 looms over recovery",
+       "url": "https://crypto.news/solana-price-rebounds-62-75-resistance/",
+       "score": 83.4,
+       "hits": [
+        {
+         "word": "rebounds",
+         "weight": 1.5,
+         "negated": false
+        },
+        {
+         "word": "recovery",
+         "weight": 1.5,
+         "negated": false
+        }
+       ]
+      },
+      {
+       "title": "Solana Slides to $67.52 as Long Liquidations Reach $11.29 Million",
+       "url": "https://econotimes.com/Solana-Slides-to-67-52-as-Long-Liquidations-Reach-11-29-Million-1782868",
+       "score": -76.2,
+       "hits": [
+        {
+         "word": "slides",
+         "weight": -1.5,
+         "negated": false
+        },
+        {
+         "word": "long",
+         "weight": 0.5,
+         "negated": false
+        },
+        {
+         "word": "liquidations",
+         "weight": -1.5,
+         "negated": false
+        }
+       ]
+      },
+      {
+       "title": "Why Solana Crashed 13% Today: Sell-Off, Liquidations and the NSA's Quantum Warning",
+       "url": "https://www.cryptotimes.io/2026/12/03/why-solana-crashed-13-today-sell-off-liquidations-and-the-nsas-quantum-warning/",
+       "score": -99.5,
+       "hits": [
+        {
+         "word": "crashed",
+         "weight": -2.5,
+         "negated": false
+        },
+        {
+         "word": "sell-off",
+         "weight": -2,
+         "negated": false
+        },
+        {
+         "word": "liquidations",
+         "weight": -1.5,
+         "negated": false
+        },
+        {
+         "word": "warning",
+         "weight": -1.5,
+         "negated": false
+        }
+       ]
+      },
+      {
+       "title": "SOL Slides Amid Quantum Fears",
+       "url": "https://coinmarketcap.com/cmc-ai/solana/latest-updates/",
+       "score": -88.5,
+       "hits": [
+        {
+         "word": "slides",
+         "weight": -1.5,
+         "negated": false
+        },
+        {
+         "word": "fears",
+         "weight": -2,
+         "negated": false
+        }
+       ]
+      },
+      {
+       "title": "Bitcoin leads way as large cryptocurrencies decrease",
+       "url": "https://www.marketwatch.com/data-news/bitcoin-leads-way-as-large-cryptocurrencies-decrease-cd4606e8-86b0771f9243",
+       "score": -19.7,
+       "hits": [
+        {
+         "word": "leads",
+         "weight": 1,
+         "negated": false
+        },
+        {
+         "word": "decrease",
+         "weight": -1.5,
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    "funding": {
+     "funding_hourly_pct": 0.00125,
+     "percentile_in_week": 76.8,
+     "n_hours": 192
+    },
+    "price": {
+     "return_24h_pct": -6.16,
+     "last_close": 67.692
+    },
+    "herd": {
+     "label": "SELL",
+     "inputs_used": 14,
+     "built_at_ist": "04 Dec, 00:21 IST"
+    }
+   },
+   "open_interest_usd": 298427625,
+   "mark": 67.205
+  },
+  "HYPE": {
+   "meter": -17.6,
+   "label": "mixed",
+   "extreme": false,
+   "sub_scores": {
+    "posts": -6.9,
+    "words": -1.9,
+    "news": -53.9,
+    "funding": 17.7,
+    "price": -38.4,
+    "herd": -22.0
+   },
+   "effective_weights": {
+    "posts": 0.2,
+    "words": 0.15,
+    "news": 0.1,
+    "funding": 0.1,
+    "price": 0.15,
+    "herd": 0.3
+   },
+   "detail": {
+    "posts": {
+     "n_posts": 25,
+     "n_spam": 1,
+     "n_scored": 17,
+     "n_neutral": 8,
+     "n_authors": 9,
+     "rows": [
+      {
+       "id": "2128476109066920193",
+       "user": "ProjectionsLab",
+       "url": "https://x.com/ProjectionsLab/status/2128476109066920193",
+       "followers": 558,
+       "likes": 2,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Funding, HYPE perpetual. On Hyperliquid, HYPE perpetual longs are paying shorts 86% a year (0.0098% an hour), against a usual 11%. Open interest: $1.11B. $HYPE #Hyperliquid",
+       "score": 0.0,
+       "hits": [
+        {
+         "word": "longs",
+         "weight": 0.5,
+         "negated": false
+        },
+        {
+         "word": "shorts",
+         "weight": -0.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 2.034,
+       "notes": [
+        "2 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128500011788861660",
+       "user": "ProjectionsLab",
+       "url": "https://x.com/ProjectionsLab/status/2128500011788861660",
+       "followers": 558,
+       "likes": 2,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Funding, HYPE perpetual. On Hyperliquid, HYPE perpetual shorts are paying longs 24% a year (0.0027% an hour), against a usual 11%. Open interest: $1.20B. $HYPE #Hyperliquid",
+       "score": 0.0,
+       "hits": [
+        {
+         "word": "shorts",
+         "weight": -0.5,
+         "negated": false
+        },
+        {
+         "word": "longs",
+         "weight": 0.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 2.034,
+       "notes": [
+        "2 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128504536109400221",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128504536109400221",
+       "followers": 1755,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Hyperliquid is closing in on 50 million HYPE burned. Latest burn statistics: Last 24 hours: 21.45K HYPE ($1.44M). Last 7 days: 179.16K HYPE ($11.66M). Last 30 days: 1.07M HYPE ($76.33M).",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 0.216,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128561152863211771",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128561152863211771",
+       "followers": 1755,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Hyperliquid Strategies ($PURR) continues to strengthen its treasury while reducing its outstanding share count. Approximately 1.72M $PURR shares repurchased for $14M.",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 0.216,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128499688643199111",
+       "user": "CryptoAnimon",
+       "url": "https://x.com/CryptoAnimon/status/2128499688643199111",
+       "followers": 62,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Watch 56.62 on HYPE. A $3.9M Hyperliquid long (7.4x, entry 61.87) gets liquidated there. Our weekly HYPE target is 56.00. If we're right, this wallet finds out first. Position: HYPE long $3.9M, +$123K unrealized.",
+       "score": -38.0,
+       "hits": [
+        {
+         "word": "long",
+         "weight": 0.5,
+         "negated": false
+        },
+        {
+         "word": "liquidated",
+         "weight": -2,
+         "negated": false
+        },
+        {
+         "word": "long",
+         "weight": 0.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 0.929,
+       "notes": [
+        "2 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128531323304189974",
+       "user": "ricardo_jorge",
+       "url": "https://x.com/ricardo_jorge/status/2128531323304189974",
+       "followers": 414,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "HYPERLIQUID UPDATE, 3 Dec 2026. HYPE/BTC printed a new all-time high, with HYPE near $66. Hyperliquid protocol revenue passed $7.28M over the last 24h.",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 2.627,
+       "notes": []
+      },
+      {
+       "id": "2128495295482745329",
+       "user": "heliosliq",
+       "url": "https://x.com/heliosliq/status/2128495295482745329",
+       "followers": 1327,
+       "likes": 15,
+       "reposts": 3,
+       "replies": 3,
+       "text": "Introducing Hedged LP on Helios. LPs earn fees, but the position's dollar value still rides HYPE. When HYPE drops 8%, so does your position. Now you can cancel that out.",
+       "score": -53.7,
+       "hits": [
+        {
+         "word": "drops",
+         "weight": -1.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 7.496,
+       "notes": []
+      },
+      {
+       "id": "2128537041159733707",
+       "user": "Ynevii",
+       "url": "https://x.com/Ynevii/status/2128537041159733707",
+       "followers": 53,
+       "likes": 2,
+       "reposts": 0,
+       "replies": 3,
+       "text": "Deep Dive #2 Hyperliquid. Hyperliquid spent $79M buying back $HYPE in 30 days, 21x what Lighter spent on its own token. So I checked the team's unlocks. October: 3.75M HYPE came out of staking for an OTC sale.",
+       "score": 19.7,
+       "hits": [
+        {
+         "word": "buying",
+         "weight": 1,
+         "negated": false
+        },
+        {
+         "word": "unlocks",
+         "weight": -0.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 3.199,
+       "notes": []
+      },
+      {
+       "id": "2128535085976891813",
+       "user": "autoliquidtrade",
+       "url": "https://x.com/autoliquidtrade/status/2128535085976891813",
+       "followers": 122,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "1.6% down in 24h for HYPE on Hyperliquid. a HYPE/BTC high can coexist with a falling HYPE price, @jamesonxbt.",
+       "score": -76.2,
+       "hits": [
+        {
+         "word": "down",
+         "weight": -1,
+         "negated": false
+        },
+        {
+         "word": "falling",
+         "weight": -1.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 2.121,
+       "notes": []
+      },
+      {
+       "id": "2128538117615632497",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128538117615632497",
+       "followers": 1755,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 2,
+       "text": "Hyperliquid dominates November's crypto revenue rankings once again. Top 5 by monthly revenue: $HYPE $77.7M (+12%), $PUMP $38.2M (-39%), $SKY $14.2M (+3%), $AERO $8.3M (+6%), $AAVE $7.3M (+19%).",
+       "score": 38.0,
+       "hits": [
+        {
+         "word": "pump",
+         "weight": 1,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 0.32,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128499497005453616",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128499497005453616",
+       "followers": 1755,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Hyperliquid is pulling ahead of Solana. Hyperliquid: $7.36B. Solana: $4.64B. Hyperliquid now leads Solana by approximately 58.6% in the metric shown.",
+       "score": 53.7,
+       "hits": [
+        {
+         "word": "pulling",
+         "weight": 0.5,
+         "negated": false
+        },
+        {
+         "word": "leads",
+         "weight": 1,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 0.216,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128559725335732289",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128559725335732289",
+       "followers": 1755,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Hyperliquid's genesis airdrop was truly extraordinary. On November 29, 2024, some of the largest airdrop recipients among ALPHA referrals received incredible amounts of HYPE. Top five allocations: 1,455,033 HYPE, $117.8M.",
+       "score": 38.0,
+       "hits": [
+        {
+         "word": "extraordinary",
+         "weight": 1,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 0.0,
+       "notes": [
+        "airdrop, whitelist or signals pitch"
+       ]
+      },
+      {
+       "id": "2128557929355780586",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128557929355780586",
+       "followers": 1755,
+       "likes": 1,
+       "reposts": 1,
+       "replies": 0,
+       "text": "Hyperliquid ecosystem, five developments worth watching. The portfolio margin liquidation account generated $3.53M in PnL after liquidating $25.2M in collateral across 361 accounts.",
+       "score": -53.7,
+       "hits": [
+        {
+         "word": "liquidation",
+         "weight": -1.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 0.347,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128500757762842830",
+       "user": "analyticsinme",
+       "url": "https://x.com/analyticsinme/status/2128500757762842830",
+       "followers": 12532,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Hyperliquid's HYPE Joins Franklin Templeton Crypto Index ETF. Hyperliquid gains further institutional exposure as Franklin Templeton adds HYPE to its crypto index ETF.",
+       "score": 76.2,
+       "hits": [
+        {
+         "word": "etf",
+         "weight": 0.5,
+         "negated": false
+        },
+        {
+         "word": "gains",
+         "weight": 1,
+         "negated": false
+        },
+        {
+         "word": "institutional",
+         "weight": 0.5,
+         "negated": false
+        },
+        {
+         "word": "etf",
+         "weight": 0.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 4.098,
+       "notes": []
+      },
+      {
+       "id": "2128510085479727384",
+       "user": "fuckeverycrypto",
+       "url": "https://x.com/fuckeverycrypto/status/2128510085479727384",
+       "followers": 4697,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Fuck Hyperliquid! $HYPE #Hyperliquid",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 3.673,
+       "notes": []
+      },
+      {
+       "id": "2128560721479028998",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128560721479028998",
+       "followers": 1755,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Hyperliquid is generating over $8 million in daily revenue, even in a bear market. Last 24 hours: Gross fees: $8.79M. Revenue: $8.03M. $HYPE burned: 124,710.",
+       "score": -66.4,
+       "hits": [
+        {
+         "word": "bear",
+         "weight": -2,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 0.216,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128556114685898785",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128556114685898785",
+       "followers": 1755,
+       "likes": 1,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Hyperliquid reaches a new all-time high of 372,852 active traders despite the broader market downturn. Active traders: 372,852, new ATH. $HYPE holders: 270,000+.",
+       "score": 76.2,
+       "hits": [
+        {
+         "word": "ath",
+         "weight": 2.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 0.282,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128504561518158073",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128504561518158073",
+       "followers": 1755,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Let's build something strong. Hyperliquid. #Hyperliquid #HYPE",
+       "score": 38.0,
+       "hits": [
+        {
+         "word": "strong",
+         "weight": 1,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 0.216,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128489438921548196",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128489438921548196",
+       "followers": 1755,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Rolling into the future with the Hyperliquid crew. Different personalities. Different styles. One ecosystem. #Hyperliquid #HYPE #Hypurr #HyperEVM",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 0.216,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128479519107690724",
+       "user": "CryptoAnimon",
+       "url": "https://x.com/CryptoAnimon/status/2128479519107690724",
+       "followers": 62,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "HYPE price to watch: 55.35. That's where a $11.8M Hyperliquid long (10.9x, entry 69.71) gets liquidated. Our weekly HYPE target is 56.00. Position: HYPE long $11.8M, entry 69.71, now 58.62, -$2.2M unrealized.",
+       "score": -38.0,
+       "hits": [
+        {
+         "word": "long",
+         "weight": 0.5,
+         "negated": false
+        },
+        {
+         "word": "liquidated",
+         "weight": -2,
+         "negated": false
+        },
+        {
+         "word": "long",
+         "weight": 0.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 0.929,
+       "notes": [
+        "2 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128535801382555820",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128535801382555820",
+       "followers": 1755,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 1,
+       "text": "Hyperliquid's top 8 perpetual markets generated nearly $18.78B in trading volume over the last 24 hours. BTC $11.72B, ETH $2.35B, HYPE $1.08B, ZEC $774M, SOL $660M.",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 0.282,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128487014928404576",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128487014928404576",
+       "followers": 1755,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 1,
+       "text": "Hyperliquid's next major token unlock is just 3 days away. On December 6, approximately 9.92 million $HYPE will become eligible for release to core contributors, representing 0.99% of the maximum supply.",
+       "score": -19.7,
+       "hits": [
+        {
+         "word": "unlock",
+         "weight": -0.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 0.282,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128481550790447247",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128481550790447247",
+       "followers": 1755,
+       "likes": 6,
+       "reposts": 1,
+       "replies": 0,
+       "text": "Hyperliquid is operating in a completely different league. Top on-chain perpetual DEXs by 24H fees earned: Hyperliquid: $3.9M, Jupiter Perps: $202K, Lighter: $181.8K, Aster: $164.4K.",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 0.423,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128525503740920219",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128525503740920219",
+       "followers": 1755,
+       "likes": 1,
+       "reposts": 0,
+       "replies": 1,
+       "text": "Hyperliquid generated an impressive $6.82M in fees over the past 24 hours. 24h fees: $6.82M. Annualized fee run rate: $2.49B. Hyperliquid's share: 77.7%.",
+       "score": 53.7,
+       "hits": [
+        {
+         "word": "impressive",
+         "weight": 1.5,
+         "negated": false
+        }
+       ],
+       "rules": [],
+       "weight": 0.32,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      },
+      {
+       "id": "2128563283774902491",
+       "user": "HypedLaunches",
+       "url": "https://x.com/HypedLaunches/status/2128563283774902491",
+       "followers": 1755,
+       "likes": 0,
+       "reposts": 0,
+       "replies": 0,
+       "text": "Hyperliquid Strategies ($PURR) holds more in HYPE than its entire fully diluted market capitalization. Treasury: Token price: $64.96. Holdings: 38.9M HYPE. Digital asset value: $2.53B.",
+       "score": 0.0,
+       "hits": [],
+       "rules": [],
+       "weight": 0.216,
+       "notes": [
+        "15 posts by this author: weight divided"
+       ]
+      }
+     ]
+    },
+    "words": {
+     "recent_bull_share": 0.5784,
+     "week_mean": 0.58,
+     "week_sd": 0.04,
+     "z": -0.04,
+     "n_posts_recent": 1447,
+     "n_posts_week": 22689
+    },
+    "news": {
+     "n": 4,
+     "rows": [
+      {
+       "title": "Hyperliquid Falls 4.3% in One Hour to $57.41; $2.54M Liquidated",
+       "url": "https://www.tokenpost.com/news/investing/67655",
+       "score": -88.5,
+       "hits": [
+        {
+         "word": "falls",
+         "weight": -1.5,
+         "negated": false
+        },
+        {
+         "word": "liquidated",
+         "weight": -2,
+         "negated": false
+        }
+       ]
+      },
+      {
+       "title": "What Moved Hyperliquid Today: Liquidations, OI",
+       "url": "https://blockmetric.io/hyperliquid-today",
+       "score": -53.7,
+       "hits": [
+        {
+         "word": "liquidations",
+         "weight": -1.5,
+         "negated": false
+        }
+       ]
+      },
+      {
+       "title": "Why is HYPE's price down today? HYPE has fallen much less than the broader market",
+       "url": "https://coinmarketcap.com/cmc-ai/hyperliquid/price-analysis/",
+       "score": -19.7,
+       "hits": [
+        {
+         "word": "down",
+         "weight": -1,
+         "negated": false
+        }
+       ]
+      },
+      {
+       "title": "Hyperliquid Hosts Massive Liquidation",
+       "url": "https://coinmarketcap.com/cmc-ai/hyperliquid/latest-updates/",
+       "score": -53.7,
+       "hits": [
+        {
+         "word": "liquidation",
+         "weight": -1.5,
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    "funding": {
+     "funding_hourly_pct": 0.00125,
+     "percentile_in_week": 58.9,
+     "n_hours": 192
+    },
+    "price": {
+     "return_24h_pct": -2.02,
+     "last_close": 64.976
+    },
+    "herd": {
+     "label": "NEUTRAL",
+     "inputs_used": 13,
+     "built_at_ist": "04 Dec, 00:21 IST"
+    }
+   },
+   "open_interest_usd": 1187192811,
+   "mark": 64.883
+  }
+ }
+}

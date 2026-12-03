@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perps Sentiment Meter</title>
+<meta name="description" content="A read-only sentiment meter for SOL and HYPE, with a written market read. Untested.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p class="small"><span class="tag">Untested</span> Read-only. Public data only. Not advice.</p>
+<h1>Perps Sentiment Meter</h1>
+<p class="lead">One needle for SOL and one for HYPE, from -100 (bearish) to +100 (bullish), and the written read behind them.</p>
+
+<h2>The needles</h2>
+<p class="small" id="asof">Loading data/meter_latest.json</p>
+<div id="scales"></div>
+<p class="small">Open circles are the six parts. The bar is the weighted meter. Labels start at plus or minus 30.</p>
+
+<h2>The market read</h2>
+<div id="report">Loading reports/latest.html</div>
+
+<h2>How each part is made</h2>
+<table id="weights"><thead><tr><th>Part</th><th class="n">Weight</th><th>From</th></tr></thead><tbody></tbody></table>
+
+<h2>First check against price</h2>
+<p>Hourly X word counts and funding, tested against the next 1, 4 and 24 hour return, with the rules written before the run. Result: <strong>no relationship found</strong>. Details and the full table are in <a href="first-check.html">the first check</a> and <a href="https://github.com/PrafullJ0shi/perps-sentiment-meter/blob/main/PREREGISTRATION.md">the preregistration</a>.</p>
+<figure class="wide">
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/dots-dark.svg"><img alt="Dot chart of correlations between sentiment signals and forward returns, nearly all inside the noise band" src="img/dots-light.svg"></picture>
+<figcaption class="small">Spearman correlation, sample and holdout. Shaded band: about 95% of what noise produces.</figcaption>
+</figure>
+
+<h2>How it was built</h2>
+<figure class="wide">
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/architecture-dark.svg"><img alt="Five sources are cleaned, scored, combined into the meter and written as a report" src="img/architecture-light.svg"></picture>
+</figure>
+
+<h2>Caveats</h2>
+<ul>
+<li>Sentiment is often a lagging signal, and at extremes a contrarian one. The meter describes the mood. It does not forecast.</li>
+<li>The live meter has no track record. The only history X allows is 7 days, so only two of its inputs could be graded, and they showed nothing.</li>
+<li>Word counts include bots and shill posts. The post sample is one page of 25 posts per coin.</li>
+<li>Nothing here is trading advice.</li>
+</ul>
+<p class="small">Code and data: <a href="https://github.com/PrafullJ0shi/perps-sentiment-meter">github.com/PrafullJ0shi/perps-sentiment-meter</a>. Sister project: <a href="https://github.com/PrafullJ0shi/herd-of-top-traders">Herd of Top Traders</a>.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

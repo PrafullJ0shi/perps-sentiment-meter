@@ -1,0 +1,54 @@
+<h2>Market read, SOL and HYPE, as of 2026-12-03T19:00:00Z</h2>
+<p>Read-only. Public data only. Not advice. The meter is <strong>untested</strong> (see <code>PREREGISTRATION.md</code> and <code>docs/first-check.md</code>).</p>
+<p>Sentiment is often a lagging signal: people talk after price moves. At extremes it can be a contrarian one. The first check on a week of data found no forward link, so treat the needle as a description of the mood, not a forecast.</p>
+<h3>In one paragraph</h3>
+<p>SOL reads -18.6 (mixed). The biggest pull down is 24h price move (-84.3), the biggest pull up is funding rate position (+53.6). The bullish share of X talk is close to its weekly average (z +0.30). HYPE reads -17.6 (mixed). The biggest pull down is herd of top traders meter (-22.0), the biggest pull up is funding rate position (+17.7). The bullish share of X talk is close to its weekly average (z -0.04).</p>
+<h3>SOL: meter -18.6, mixed</h3>
+<p>The meter is mixed (labels start at plus or minus 30). Mark price 67.205, -6.16% over 24 hours. Open interest about $298M, funding 0.00125% per hour (+11.0% a year, longs pay when positive).</p>
+<table><thead><tr><th class="">Part</th><th class="n">Score</th><th class="n">Weight used</th><th class="">What it is made from</th></tr></thead><tbody>
+<tr><td class="">Reach-weighted X posts</td><td class="n">-0.9</td><td class="n">0.20</td><td class="">24 posts from 23 authors, 5 given zero weight as spam, 13 with no scored word</td></tr>
+<tr><td class="">X word counts (bull vs bear words)</td><td class="n">+14.6</td><td class="n">0.15</td><td class="">bullish-word share 0.585 over the last 6h vs 0.564 for the week (z +0.30), 2,559 posts in the last 6h</td></tr>
+<tr><td class="">Headlines</td><td class="n">-40.1</td><td class="n">0.10</td><td class="">5 headlines</td></tr>
+<tr><td class="">Funding rate position</td><td class="n">+53.6</td><td class="n">0.10</td><td class="">funding at the 77th percentile of 192 hours</td></tr>
+<tr><td class="">24h price move</td><td class="n">-84.3</td><td class="n">0.15</td><td class="">close 67.692</td></tr>
+<tr><td class="">Herd of Top Traders meter</td><td class="n">-31.2</td><td class="n">0.30</td><td class="">Herd label SELL, 14 inputs</td></tr>
+</tbody></table>
+<h4>What people are saying</h4>
+<ul>
+<li>@MoleCrypto_ (676 followers, 0 likes), score +92.2 from adoption (+1), bullish (+3): "While others debate narratives, $Solana just keeps building and scaling. Sub-second transactions. Thriving DeFi + memes + consumer apps. Dev..." <a href="https://x.com/MoleCrypto_/status/2128558125447811569">post</a></li>
+<li>@ProjectionsLab (558 followers, 1 likes), score -38.0 from down (-1): "Price move, Solana. Solana is down 11.4% in 24 hours, at $63.89. On Kalshi, Solana at $63.50 or above at the 9:00 AM ET close costs 52.7 cen..." <a href="https://x.com/ProjectionsLab/status/2128476127639248921">post</a></li>
+<li>@MarketCapOf (13,178 followers, 0 likes), score -19.7 from threat (-1.5), upgrade (+1): "Solana is racing to secure its network against a threat that could reshape blockchain security, with developers targeting March 2027 for a q..." <a href="https://x.com/MarketCapOf/status/2128475275621183692">post</a></li>
+</ul>
+<p>Texts are in <code>data/raw/x_posts_live.json</code> and every post's score is in <code>docs/posts-scored.md</code>.</p>
+<h4>Headlines</h4>
+<ul>
+<li>Solana rebounds from $62 as $75 looms over recovery, score +83.4. <a href="https://crypto.news/solana-price-rebounds-62-75-resistance/">https://crypto.news/solana-price-rebounds-62-75-resistance/</a></li>
+<li>Solana Slides to $67.52 as Long Liquidations Reach $11.29 Million, score -76.2. <a href="https://econotimes.com/Solana-Slides-to-67-52-as-Long-Liquidations-Reach-11-29-Million-1782868">https://econotimes.com/Solana-Slides-to-67-52-as-Long-Liquidations-Reach-11-29-Million-1782868</a></li>
+<li>Why Solana Crashed 13% Today: Sell-Off, Liquidations and the NSA's Quantum Warning, score -99.5. <a href="https://www.cryptotimes.io/2026/12/03/why-solana-crashed-13-today-sell-off-liquidations-and-the-nsas-quantum-warning/">https://www.cryptotimes.io/2026/12/03/why-solana-crashed-13-today-sell-off-liquidations-and-the-nsas-quantum-warning/</a></li>
+<li>SOL Slides Amid Quantum Fears, score -88.5. <a href="https://coinmarketcap.com/cmc-ai/solana/latest-updates/">https://coinmarketcap.com/cmc-ai/solana/latest-updates/</a></li>
+<li>Bitcoin leads way as large cryptocurrencies decrease, score -19.7. <a href="https://www.marketwatch.com/data-news/bitcoin-leads-way-as-large-cryptocurrencies-decrease-cd4606e8-86b0771f9243">https://www.marketwatch.com/data-news/bitcoin-leads-way-as-large-cryptocurrencies-decrease-cd4606e8-86b0771f9243</a></li>
+</ul>
+<h3>HYPE: meter -17.6, mixed</h3>
+<p>The meter is mixed (labels start at plus or minus 30). Mark price 64.883, -2.02% over 24 hours. Open interest about $1,187M, funding 0.00125% per hour (+11.0% a year, longs pay when positive).</p>
+<table><thead><tr><th class="">Part</th><th class="n">Score</th><th class="n">Weight used</th><th class="">What it is made from</th></tr></thead><tbody>
+<tr><td class="">Reach-weighted X posts</td><td class="n">-6.9</td><td class="n">0.20</td><td class="">25 posts from 9 authors, 1 given zero weight as spam, 8 with no scored word</td></tr>
+<tr><td class="">X word counts (bull vs bear words)</td><td class="n">-1.9</td><td class="n">0.15</td><td class="">bullish-word share 0.578 over the last 6h vs 0.580 for the week (z -0.04), 1,447 posts in the last 6h</td></tr>
+<tr><td class="">Headlines</td><td class="n">-53.9</td><td class="n">0.10</td><td class="">4 headlines</td></tr>
+<tr><td class="">Funding rate position</td><td class="n">+17.7</td><td class="n">0.10</td><td class="">funding at the 59th percentile of 192 hours</td></tr>
+<tr><td class="">24h price move</td><td class="n">-38.4</td><td class="n">0.15</td><td class="">close 64.976</td></tr>
+<tr><td class="">Herd of Top Traders meter</td><td class="n">-22.0</td><td class="n">0.30</td><td class="">Herd label NEUTRAL, 13 inputs</td></tr>
+</tbody></table>
+<h4>What people are saying</h4>
+<ul>
+<li>@heliosliq (1,327 followers, 15 likes), score -53.7 from drops (-1.5): "Introducing Hedged LP on Helios. LPs earn fees, but the position's dollar value still rides HYPE. When HYPE drops 8%, so does your position...." <a href="https://x.com/heliosliq/status/2128495295482745329">post</a></li>
+<li>@analyticsinme (12,532 followers, 0 likes), score +76.2 from etf (+0.5), gains (+1), institutional (+0.5), etf (+0.5): "Hyperliquid's HYPE Joins Franklin Templeton Crypto Index ETF. Hyperliquid gains further institutional exposure as Franklin Templeton adds HY..." <a href="https://x.com/analyticsinme/status/2128500757762842830">post</a></li>
+<li>@autoliquidtrade (122 followers, 0 likes), score -76.2 from down (-1), falling (-1.5): "1.6% down in 24h for HYPE on Hyperliquid. a HYPE/BTC high can coexist with a falling HYPE price, @jamesonxbt." <a href="https://x.com/autoliquidtrade/status/2128535085976891813">post</a></li>
+</ul>
+<p>Texts are in <code>data/raw/x_posts_live.json</code> and every post's score is in <code>docs/posts-scored.md</code>.</p>
+<h4>Headlines</h4>
+<ul>
+<li>Hyperliquid Falls 4.3% in One Hour to $57.41; $2.54M Liquidated, score -88.5. <a href="https://www.tokenpost.com/news/investing/67655">https://www.tokenpost.com/news/investing/67655</a></li>
+<li>What Moved Hyperliquid Today: Liquidations, OI, score -53.7. <a href="https://blockmetric.io/hyperliquid-today">https://blockmetric.io/hyperliquid-today</a></li>
+<li>Why is HYPE's price down today? HYPE has fallen much less than the broader market, score -19.7. <a href="https://coinmarketcap.com/cmc-ai/hyperliquid/price-analysis/">https://coinmarketcap.com/cmc-ai/hyperliquid/price-analysis/</a></li>
+<li>Hyperliquid Hosts Massive Liquidation, score -53.7. <a href="https://coinmarketcap.com/cmc-ai/hyperliquid/latest-updates/">https://coinmarketcap.com/cmc-ai/hyperliquid/latest-updates/</a></li>
+</ul>
