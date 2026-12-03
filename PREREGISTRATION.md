@@ -48,3 +48,8 @@ A signal counts as "worth testing live" only if, for the same coin and horizon, 
 ## Forward grading of the live meter
 
 From now on `psm run` appends each reading to `data/history.jsonl`. After at least 30 days of readings, `psm grade` repeats steps 1 to 5 on the full meter with the same rules and a fresh holdout of the last 30%. Until then the live meter is labelled **untested**.
+
+## Clarifications added 4 Dec 2026 (after the first run, earlier text unchanged)
+
+- "Past 4h return" in the lag check means the return over the 4 hours ending at the signal hour. The signal is not allowed to see anything after that hour.
+- The talk z-score uses the mean and spread of the whole 143 hour window, so it has a small look-ahead. That makes the result slightly generous to signal A, not harsher. It is a known flaw, fixed in a later version by using a rolling window.
